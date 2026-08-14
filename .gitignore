@@ -1,0 +1,56 @@
+# =========================
+# Python Virtual Environments
+# =========================
+venv/
+env/
+.venv/
+.env/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IPython
+profile_default/
+ipython_config.py
+
+# =========================
+# Python Cache & Bytecode
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# =========================
+# Data & Logs (Common in Data Science)
+# =========================
+# It's best practice to ignore data files so you don't commit large datasets
+*.csv
+*.tsv
+*.dat
+*.sqlite
+*.db
+*.log
+
+# =========================
+# Secrets & Configurations
+# =========================
+.env
+secrets.json
+credentials.json
+
+# =========================
+# OS & Editor Files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+
+src/data/bank_data_test.csv
+src/data/bank_data_train.csv
