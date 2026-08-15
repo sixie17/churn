@@ -51,6 +51,11 @@ Thumbs.db
 .idea/
 *.swp
 
-
+bin/
+lib/
+lib64
+share/
+etc/
+include/
 src/data/bank_data_test.csv
 src/data/bank_data_train.csv
