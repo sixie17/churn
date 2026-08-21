@@ -28,7 +28,6 @@ __pycache__/
 # Data & Logs (Common in Data Science)
 # =========================
 # It's best practice to ignore data files so you don't commit large datasets
-*.csv
 *.tsv
 *.dat
 *.sqlite
