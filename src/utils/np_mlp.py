@@ -13,7 +13,7 @@ import numpy as np
 def xavier_init(shape):
     in_dim, out_dim = shape
     xavier_limit = np.sqrt(6.)/np.sqrt(in_dim + out_dim)
-    weight_vals = np.random.uniform(-xavier_limit, xavier_limit, size(in_dim, out_dim))
+    weight_vals = np.random.uniform(-xavier_limit, xavier_limit, size=(in_dim, out_dim))
     return weight_vals
 
 
@@ -66,7 +66,15 @@ def train_mlp_model(model, optimizer, X_train, y_train, X_val, y_val, epochs=10,
     """
     Main execution loop managing dataset slicing, iteration logging, and validation evaluation.
     """
+    X_train = np.asarray(X_train)
+    y_train = np.asarray(y_train).reshape(-1, 1)
+    X_val = np.asarray(X_val)
+    y_val = np.asarray(y_val).reshape(-1, 1)
+
     num_samples = X_train.shape[0]
+    num_features = X_train.shape[1]
+    print("samples", num_samples)
+    print("features", num_features)
     best_auc = -1.0
     best_params = None
     
